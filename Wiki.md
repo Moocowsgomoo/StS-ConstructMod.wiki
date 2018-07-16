@@ -1,3 +1,6 @@
+### New Keywords
+ - **Cycle:** When this card is drawn, discard it and draw a new card. Works once per card per turn. Usually, cards will only cycle if some condition is met (ie. **Cycle** if your Strength < 0).
+
 ### Card & Relic List:
 [Click Here!](https://docs.google.com/spreadsheets/d/15IW24uQ3GVjkAM2wEQC83939FRxfUPWoshojcNTimdM)
 
