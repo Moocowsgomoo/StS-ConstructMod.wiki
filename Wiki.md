@@ -1,5 +1,3 @@
-Welcome to the StS-ConstructMod wiki!
-
 ### Card & Relic List:
 [Click Here!](https://docs.google.com/spreadsheets/d/15IW24uQ3GVjkAM2wEQC83939FRxfUPWoshojcNTimdM)
 
