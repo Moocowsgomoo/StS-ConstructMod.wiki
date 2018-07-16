@@ -1,4 +1,4 @@
-### New Keywords
+### New Keyword:
  - **Cycle:** When this card is drawn, discard it and draw a new card. Works once per card per turn. Usually, cards will only cycle if some condition is met (ie. **Cycle** if your Strength < 0).
 
 ### Card & Relic List:
